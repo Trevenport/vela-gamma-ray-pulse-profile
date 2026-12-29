@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+.vscode/
+.idea/
+
+# Supervisor-supplied and other non-public data never goes in this repo
+offPeak.txt
+*_private.*
